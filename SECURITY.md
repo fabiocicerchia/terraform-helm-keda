@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-terraform-helm-keda` receives security fixes.
+Only the latest release of `terraform-helm-keda` receives security fixes.
 
 ## Reporting a vulnerability
 
